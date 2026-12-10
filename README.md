@@ -4,9 +4,13 @@
 
 **Магазин цифровых товаров: каталог, корзина, автовыдача, оплата Stars и СБП.**
 
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 </div>
+
+<p align="center"><a href="https://t.me/NovaStoreDemo4144bot"><img src="https://img.shields.io/badge/Живое_демо-@NovaStoreDemo4144bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+
+<p align="center"><b>Попробовать:</b> <a href="https://t.me/NovaStoreDemo4144bot">@NovaStoreDemo4144bot</a>. Открой каталог, положи товар в корзину и оформи заказ. Оплата в демо-режиме.</p>
 
 ## Как выглядит
 
