@@ -1,22 +1,26 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Nova Store — Цифровые товары в Telegram">
+  </picture>
+</p>
 
-# Nova Store
+<p align="center">
+  <a href="https://t.me/NovaStoreDemo4144bot"><img src="docs/readme/demo-violet.svg" alt="Демо" width="105"></a> &nbsp;
+  <a href="#start"><img src="docs/readme/start.svg" alt="Запуск" width="112"></a>
+</p>
 
-**Магазин цифровых товаров: каталог, корзина, автовыдача, оплата Stars и СБП.**
+<p align="center"><strong>Магазин цифровых товаров: каталог, корзина, автовыдача, оплата Stars и СБП.</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/nova-store-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/nova-store-bot/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
-</div>
-
-<p align="center"><a href="https://t.me/NovaStoreDemo4144bot"><img src="https://img.shields.io/badge/Живое_демо-@NovaStoreDemo4144bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><sub>Python · aiogram 3 · Telegram Stars · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/NovaStoreDemo4144bot">@NovaStoreDemo4144bot</a>. Открой каталог, положи товар в корзину и оформи заказ. Оплата в демо-режиме.</p>
 
-## Как выглядит
+## <a><img src="docs/readme/bag.svg" width="35" alt="" align="absmiddle"></a>Как выглядит
 
 <p align="center"><img src="docs/chat.png" width="380" alt="чат с ботом"></p>
 
-## Описание
+## <a><img src="docs/readme/bag.svg" width="35" alt="" align="absmiddle"></a>Описание
 
 Бот-магазин на **aiogram 3**: каталог с обложками, корзина, промокоды, оплата **Telegram Stars** и **СБП через Platega**, мгновенная автовыдача товара и админ-панель прямо в Telegram.
 
@@ -63,7 +67,9 @@
 
 **Демо-режим** (`DEMO_PAYMENTS=1`) добавляет кнопку «Демо-оплата», которая проходит тот же путь `mark_paid → выдача`, но без денег. Нужен для показа портфолио. **В проде держи `DEMO_PAYMENTS=0`.**
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 pip install -r requirements.txt
@@ -72,7 +78,7 @@ python -m bot.seed          # демо-каталог: 8 товаров, обл�
 python -m bot.main
 ```
 
-## Тесты
+## <a><img src="docs/readme/check.svg" width="35" alt="" align="absmiddle"></a>Тесты
 
 ```bash
 python -m unittest -v tests.test_shop   # 21 офлайн-тест денежной логики
@@ -99,4 +105,8 @@ bot/
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-violet.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/nova-store-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/nova-store-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
